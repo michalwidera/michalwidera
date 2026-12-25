@@ -2,6 +2,7 @@
 - 👀 I’m interested in time series databases and processing systems.
 - 📫 How to reach me: visit http://widera.com.pl or email michal@ this domain.
 - :construction_worker: My main project on GitHub is [RetractorDB](https://github.com/michalwidera/retractordb).
+- 🕹️ My old 8-bit Atari productions are listed on [Demozoo](https://demozoo.org/sceners/49672/).
 
 ### RetractorDB
 
